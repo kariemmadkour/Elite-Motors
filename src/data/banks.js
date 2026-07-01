@@ -1,0 +1,38 @@
+export const BANKS = [
+  {
+    id: 'alpha',
+    name: 'Alpha Bank',
+    tag: 'Most Popular',
+    rate: 4.9,
+    fee: 1.5,
+    minDownPct: 10,
+    maxTermMonths: 60,
+  },
+  {
+    id: 'elite-finance',
+    name: 'Elite Finance',
+    tag: 'Lowest Rate',
+    rate: 3.9,
+    fee: 2.0,
+    minDownPct: 15,
+    maxTermMonths: 48,
+  },
+  {
+    id: 'zenith',
+    name: 'Zenith Credit Union',
+    tag: 'Lowest Fees',
+    rate: 5.5,
+    fee: 1.0,
+    minDownPct: 5,
+    maxTermMonths: 60,
+  },
+  {
+    id: 'orion',
+    name: 'Orion Capital',
+    tag: 'Flexible Terms',
+    rate: 4.4,
+    fee: 1.75,
+    minDownPct: 10,
+    maxTermMonths: 60,
+  },
+]

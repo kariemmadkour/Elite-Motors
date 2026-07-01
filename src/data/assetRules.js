@@ -1,0 +1,50 @@
+export const REQUIRED_SHOTS = [
+  {
+    id: 'heroQuarter',
+    label: 'Image 1 — Front 3/4 Quarter View',
+    angle: '35° front-quarter, driver side, camera at bumper height',
+    format: 'Transparent PNG',
+    aspect: '16:9',
+    maxKb: 500,
+    padding: 'Tires must sit 6% up from the bottom edge, car centered horizontally with ~8% clear margin each side',
+    usage: 'Primary asset — drives the scroll/mouse hero animation. Vehicle must face left, headlights toward the left third of frame.',
+  },
+  {
+    id: 'sideProfile',
+    label: 'Image 2 — Exact Side Profile',
+    angle: '90° flat orthographic side profile',
+    format: 'Transparent PNG',
+    aspect: '21:9',
+    maxKb: 450,
+    padding: 'Equal 4% padding left & right of the wheelbase, wheels flush to a shared baseline',
+    usage: 'Used in the specs / finance transition state and admin thumbnail previews.',
+  },
+  {
+    id: 'rearQuarter',
+    label: 'Image 3 — Rear 3/4 Quarter View',
+    angle: '35° rear-quarter, passenger side',
+    format: 'Transparent PNG',
+    aspect: '16:9',
+    maxKb: 500,
+    padding: 'Tires 6% up from bottom edge, matches front-quarter framing',
+    usage: 'Optional gallery asset shown in the specs sheet carousel.',
+  },
+  {
+    id: 'interior',
+    label: 'Image 4 — Interior Cockpit Shot',
+    angle: 'Driver seat, dashboard-forward, wide lens',
+    format: 'WebP',
+    aspect: '4:3',
+    maxKb: 400,
+    padding: 'No cropping of dashboard center stack',
+    usage: 'Displayed in the specs card gallery strip.',
+  },
+]
+
+export const GLOBAL_RULES = [
+  'Cutout assets (hero, side, rear) must be transparent PNG — no background, no drop shadow baked in.',
+  'Hard cap: 500KB per optimized asset. Convert to WebP (quality 82) whenever the CMS allows a non-transparent format.',
+  'Never crop the tires — every shot needs the padding margin listed above or the scroll-scale animation will clip the wheels.',
+  'Neutral daylight white balance across all shots so the gold/neon overlay tint stays consistent between images.',
+  'Filename convention: <model-slug>-<shot-id>.png — e.g. aurora-suv-heroQuarter.png',
+]
